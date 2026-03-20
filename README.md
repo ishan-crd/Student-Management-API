@@ -112,4 +112,3 @@ django-assignment/
 ├── db.sqlite3
 └── README.md
 ```
-# Student-Management-API
